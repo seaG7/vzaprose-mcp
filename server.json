@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.seaG7/vzaprose-mcp",
+  "title": "ВЗапросе — 1C:Enterprise 8.3 Query Linter & Knowledge MCP",
+  "description": "Free public read-only Streamable HTTP MCP server for 1C:Enterprise 8.3 developers: 12-rule 1C:ITS query optimization linter (lint_1c_query) and search across 40 tasks, 26 engineering guides, 15 error references, and 23 query operators on vzaprose.ru.",
+  "version": "1.1.0",
+  "websiteUrl": "https://vzaprose.ru/",
+  "repository": {
+    "url": "https://github.com/seaG7/vzaprose-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vzaprose.ru/mcp"
+    }
+  ]
+}
